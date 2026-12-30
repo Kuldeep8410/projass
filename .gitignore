@@ -1,0 +1,14 @@
+# Dependencies and builds
+node_modules/
+dist/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local MongoDB data
+backend/db_data/
+
+# OS files
+.DS_Store
